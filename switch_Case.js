@@ -165,7 +165,7 @@ switch (accounType) {
       console.log("")
 }
 
-//super Market (purchase any product 10% discount)
+//super Market (you by any product 10% discount becuse shop 10th anniversery)
 let products="clothing";
 let amount="4000"
 let discount1;
@@ -178,9 +178,9 @@ switch(products){
       if (amount >= 5000) {
       discount = purchaseAmount * 0.1;
       billAmount = amount - discount;
-      console.log(billAmount);
+      console.log(products +" = "+  billAmount);
     } else {
-      console.log(amount);
+      console.log(products +" = "+ amount);
     }
     break;
 

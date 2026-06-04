@@ -1,69 +1,53 @@
 //stoke
 let category = "food";
-let stock = 20;
-let expiry = 80;
+let stock = 7;
+let expiry = 50;
 
 switch (category) {
-
-    case "electronics":
-
-        if (stock <= 0) {
-            console.log("Electronics: Out of Stock");
-        }
-        else if (stock < 10) {
-            console.log("Electronics: Low Stock - Reorder Required");
-        }
-        else {
-            console.log("Electronics: Stock Available");
-        }
-
-        break;
-
-    case "furniture":
-
-        if (stock <= 0) {
-            console.log("Furniture: Out of Stock");
-        }
-        else if (stock < 10) {
-            console.log("Furniture: Low Stock - Reorder Required");
-        }
-        else {
-            console.log("Furniture: Stock Available");
-        }
-
-        break;
-
-    case "food":
-
+  case "electronics":
     if (stock <= 0) {
-        console.log("Food: Out of Stock");
-    }
-
-    else if (stock <= 10 && expiry <= 0) {
-        console.log("Food: Low Stock & Expired");
-    }
-
-    else if (stock <= 10 && expiry <= 30) {
-        console.log("Food: Low Stock & Near Expiry");
-    }
-
-    else if (stock <= 10) {
-        console.log("Food: Low Stock");
-    }
-
-    else if (expiry <= 0) {
-        console.log("Food: in stock but Expired");
-    }
-
-    else if (expiry <= 30) {
-        console.log("Food:in stock but  Near Expiry");
-    }
-
-    else {
-        console.log("Food: Available & Fresh");
+      console.log("Electronics: Out of Stock");
+    } else if (stock < 10) {
+      console.log("Electronics: Low Stock - Reorder Required");
+    } else {
+      console.log("Electronics: Stock Available");
     }
 
     break;
+
+  case "furniture":
+    if (stock <= 0) {
+      console.log("Furniture: Out of Stock");
+    } else if (stock < 10) {
+      console.log("Furniture: Low Stock - Reorder Required");
+    } else {
+      console.log("Furniture: Stock Available");
+    }
+
+    break;
+
+  case "food":
+    if (stock <= 0) {
+      console.log("Food: Out of Stock");
+    } else if (stock <= 10 && expiry <= 0) {
+      console.log("Food: Low Stock & Expired");
+    } else if (stock <= 10 && expiry <= 30) {
+      console.log("Food: Low Stock & Near Expiry");
+    } else if (stock <= 10) {
+      console.log("Food: Low Stock");
+    } else if (expiry <= 0) {
+      console.log("Food: in stock but Expired");
+    } else if (expiry <= 30) {
+      console.log("Food:in stock but  Near Expiry");
+    } else {
+      console.log("Food: Available & Fresh");
+    }
+
+    break;
+
+
+    default:
+      console.log("your need is not avilable ")
 }
 
 
@@ -92,7 +76,6 @@ switch (role) {
   default:
     console.log("not access");
 }
-
 
 //payments
 let payment = "case";
@@ -177,6 +160,32 @@ switch (accounType) {
   case "Savings":
     console.log("your saving = " + Balance);
     break;
+
+    default:
+      console.log("")
 }
 
-//super Market
+//super Market (purchase any product 10% discount)
+let products="clothing";
+let amount="4000"
+let discount1;
+let billAmount;
+
+switch(products){
+  case "electronic":
+    case "clothing":
+    case "grocery":
+      if (amount >= 5000) {
+      discount = purchaseAmount * 0.1;
+      billAmount = amount - discount;
+      console.log(billAmount);
+    } else {
+      console.log(amount);
+    }
+    break;
+
+    default:
+      console.log("not available")
+
+}
+
